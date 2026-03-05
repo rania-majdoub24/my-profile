@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Formulaire Inscription</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>inscription</h2>
+
+<form>
+
+<div class="section">
+<label>civilité *</label><br>
+<input type="radio" name="civilite"> mademoiselle
+<input type="radio" name="civilite"> madame
+<input type="radio" name="civilite"> monsieur
+</div>
+
+<div class="section">
+<label>nom prénom</label><br>
+<input type="text" placeholder="nom">
+<input type="text" placeholder="prenom">
+</div>
+
+<div class="section">
+<label>date de naissance</label><br>
+<input type="date">
+</div>
+
+<div class="section">
+<label>adresse</label><br>
+<textarea rows="3" cols="30"></textarea>
+</div>
+
+<div class="section">
+<label>Adresse Email *</label><br>
+<input type="email" placeholder="votre email"><br>
+
+<label>Email scolaire *</label><br>
+<input type="email" placeholder="exemple@universite.tn">
+</div>
+
+<div class="section">
+<label>Téléphone</label><br>
+<input type="tel">
+</div>
+
+<div class="section">
+<label>Nationalité</label><br>
+<input type="text">
+</div>
+
+<div class="section">
+<label>État civil</label><br>
+<select>
+<option>célibataire</option>
+<option>marié(e)</option>
+<option>divorcé(e)</option>
+</select>
+</div>
+
+<!-- Niveau scolaire -->
+<div class="section">
+<label>niveau scolaire</label><br>
+<input type="radio" name="niveau_scolaire"> secondaire
+<input type="radio" name="niveau_scolaire"> universitaire
+<input type="radio" name="niveau_scolaire"> autre
+</div>
+
+<!-- Niveau d'étude -->
+<div class="section">
+<label>Niveau d'étude</label><br>
+<input type="radio" name="niveau_etude"> 1ère année
+<input type="radio" name="niveau_etude"> 2ème année
+<input type="radio" name="niveau_etude"> 3ème année
+</div>
+
+<!-- Spécialité -->
+<div class="section">
+<label>Spécialité</label><br>
+<select>
+<option>anesthésie et réanimation</option>
+<option>infirmier</option>
+<option>kinésithérapie</option>
+</select>
+</div>
+
+<div class="section">
+<label>Année universitaire</label><br>
+<input type="text" placeholder="2025/2026">
+</div>
+
+
+
+<button type="submit">inscription</button>
+<button type="reset">annuler</button>
+
+</form>
+
+</body>
+</html>
